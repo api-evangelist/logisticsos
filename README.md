@@ -64,5 +64,168 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-LogisticsOS is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://logisticsos.com
+LogisticsOS, Inc. is a Y Combinator-backed company that provides a route optimization and planning API for last-mile delivery providers and ecommerce businesses with their own fleets. Its developer-friendly REST API plans and re-plans large batches of delivery orders under complex constraints, works with real map data from OpenStreetMap, TomTom and HERE, and helps customers offer same-day and next-hour delivery at lower cost, with pay-as-you-go and volume pricing.
+
+**Areas:** Company · Logistics · Route Optimization · Last Mile Delivery · Fleet Management · Vehicle Routing · Y Combinator
+
+## LogisticsOS on APIs.io
+
+Everything profiled for LogisticsOS is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/logisticsos/](https://apis.io/providers/logisticsos/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [LogisticsOS Clustering APIs API](https://apis.io/apis/logisticsos/logisticsos-clustering-apis-api/) — The Clustering APIs API from LogisticsOS, for clustering apis.
+- [LogisticsOS Optimization APIs API](https://apis.io/apis/logisticsos/logisticsos-optimization-apis-api/) — The Optimization APIs API from LogisticsOS, for optimization apis.
+- [LogisticsOS Routing APIs API](https://apis.io/apis/logisticsos/logisticsos-routing-apis-api/) — The Routing APIs API from LogisticsOS, for routing apis.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [LogisticsOS Agentic Access](https://apis.io/agentic-access/logisticsos/logisticsos-agentic-access/)
+
+#### JSON Schema (8)
+
+The data models the API reads and writes.
+
+- [CflpRequest](https://apis.io/schemas/logisticsos/logisticsos-cflp-request/)
+- [MatrixRoutingRequest](https://apis.io/schemas/logisticsos/logisticsos-matrix-routing-request/)
+- [OnDemandRequest](https://apis.io/schemas/logisticsos/logisticsos-on-demand-request/)
+- [ReplanRequest](https://apis.io/schemas/logisticsos/logisticsos-replan-request/)
+- [TspRequest](https://apis.io/schemas/logisticsos/logisticsos-tsp-request/)
+- [VrpAsyncResponse](https://apis.io/schemas/logisticsos/logisticsos-vrp-async-response/)
+- [VrpRequest](https://apis.io/schemas/logisticsos/logisticsos-vrp-request/)
+- [VrpResponse](https://apis.io/schemas/logisticsos/logisticsos-vrp-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Logisticsos Context](https://apis.io/jsonld/logisticsos/logisticsos-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [LogisticsOS Api Services Overlay](https://apis.io/overlays/logisticsos/logisticsos-api-services-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [LogisticsOS API Rules](https://apis.io/rules/logisticsos/logisticsos-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [LogisticsOS Authentication](https://apis.io/security/logisticsos/logisticsos-authentication/)
+- [LogisticsOS Domain Security](https://apis.io/security/logisticsos/logisticsos-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [LogisticsOS Plans Pricing](https://apis.io/plans/logisticsos/logisticsos-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [LogisticsOS Rate Limits](https://apis.io/rate-limits/logisticsos/logisticsos-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.logisticsos.com/)
+- [Documentation](https://www.logisticsos.com/docs)
+- [Getting started](https://docs.jentic.com/getting-started/quickstart/)
+- [Pricing](https://www.logisticsos.com/pricing)
+- [Sign up](https://jentic.com/register)
+- [Support](https://www.logisticsos.com/contact-us)
+- [Blog](https://www.logisticsos.com/blog)
+- [Trust centre](https://trust.logisticsos.com/)
+- [Terms of service](https://www.logisticsos.com/terms-of-service)
+- [Privacy policy](https://www.logisticsos.com/privacy-policy)
+- [GitHub](https://github.com/logisticsos)
+- [Status](https://status.logisticsos.com/status/default)
+
+## API Evangelist rating
+
+**Kin Score 57.9** — strong · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 71.7 |
+| Contract governance | 22.0 |
+| Operational transparency | 59.5 |
+| Developer ergonomics | 48.3 |
+| Access clarity | 59.6 |
+
+**Agent readiness 27.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 24.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/logisticsos/](https://apis.io/providers/logisticsos/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for LogisticsOS: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/logisticsos/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
